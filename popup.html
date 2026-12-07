@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"><title>M3U & Xtream Codes Link Builder</title></head><body>
+<header><h1>M3U &amp; Xtream Link Builder</h1><p>Build playlist and guide links from your login details</p></header>
+<main>
+  <label for="server">Server URL</label><input id="server" placeholder="http://example-server.com:8080" autocomplete="off">
+  <label for="user">Username</label><input id="user" autocomplete="off">
+  <label for="pass">Password</label><input id="pass" type="password" autocomplete="off">
+  <label for="type">Playlist type</label>
+  <select id="type"><option value="m3u_plus">m3u_plus (with groups and logos)</option><option value="m3u">m3u (basic)</option></select>
+  <label for="output">Stream format</label>
+  <select id="output"><option value="ts">MPEG-TS (.ts)</option><option value="m3u8">HLS (.m3u8)</option></select>
+  <button id="build">Build links</button>
+  <div id="result" class="out" hidden></div>
+  <p class="muted">Nothing you type leaves your browser. The extension only formats the text you enter; it does not connect to any server.</p>
+</main>
+<footer>Made by vwatch. <a href="https://www.vwatchtv.com/setup" target="_blank" rel="noopener">Device setup guides</a> · <a href="https://www.vwatchtv.com/free-trial" target="_blank" rel="noopener">24-hour free trial</a></footer>
+<script src="popup.js"></script></body></html>
