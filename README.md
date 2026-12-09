@@ -9,7 +9,7 @@ Turn the login details your IPTV provider sends (server, username, password) int
 - One-click copy, warnings for case-sensitive details
 
 ## Install
-- From the Chrome Web Store (link added once published), or
+- **[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/m3u-xtream-codes-link-bui/elhhejgeflgfjjhfadchodehhaaophch)**, or
 - Download this repository, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and select this folder.
 
 ## Privacy
